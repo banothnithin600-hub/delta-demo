@@ -1,2 +1,8 @@
 # delta-demo
-This is demo Git &amp; Github class.
+This is a Demo for Git &amp;Github class.
+
+# Teacher 
+Nithin
+
+# student 
+Delta student
